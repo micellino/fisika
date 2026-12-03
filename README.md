@@ -204,11 +204,9 @@ $$v_y = g\,t \qquad v = \sqrt{v_x^2 + v_y^2} \qquad E_k = \tfrac{1}{2}\,m\,v^2$$
 
 ## 👥 Tim Pengembang: Kelompok 4
 
-| Nama | NIM |
-|---|---|
-| Michellino Dayaqqova | F11.2026.00230 |
-| Vallia Unzila Rizqyka | F11.2026.00258 |
-| Marissa Bella Mumtazanoer | F11.2026.00234 |
+- Michellino Dayaqqova
+- Vallia Unzila Rizqyka
+- Marissa Bella Mumtazanoer
 
 ---
 
