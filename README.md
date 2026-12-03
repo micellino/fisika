@@ -12,6 +12,7 @@
 ![Canvas](https://img.shields.io/badge/Canvas_2D-0369a1?style=for-the-badge)
 ![Web Audio](https://img.shields.io/badge/Web_Audio_API-7c3aed?style=for-the-badge)
 ![Responsive](https://img.shields.io/badge/Responsive-Mobile_%7C_Tablet_%7C_Desktop-10b981?style=for-the-badge)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
 **Tanpa instalasi · Tanpa build · Satu file HTML**
 
@@ -92,8 +93,8 @@ Efek suara dibuat langsung dengan **Web Audio API** (tanpa file audio). Volume m
 3. Tekan **PLAY**.
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/micellino/fisika.git
+cd fisika
 # buka index.html di browser
 ```
 
@@ -108,7 +109,7 @@ python3 -m http.server 8000
 1. Pastikan file utama bernama **`index.html`**.
 2. Buka **Settings → Pages**.
 3. Pada *Source*, pilih branch `main` dan folder `/ (root)`, lalu **Save**.
-4. Game dapat dimainkan di `https://<username>.github.io/<nama-repo>/`.
+4. Game dapat dimainkan di `https://micellino.github.io/fisika/`.
 
 > 💡 Game memuat font **Poppins** dan ikon **Font Awesome** dari CDN, jadi perlu koneksi internet agar tampilan ikon dan font tampil sempurna. Logika simulasi tetap berjalan tanpa internet.
 
@@ -188,6 +189,7 @@ $$v_y = g\,t \qquad v = \sqrt{v_x^2 + v_y^2} \qquad E_k = \tfrac{1}{2}\,m\,v^2$$
 ```text
 .
 ├── index.html     # Seluruh game: HTML + CSS + JavaScript dalam satu file
+├── LICENSE        # Lisensi MIT
 └── README.md
 ```
 
@@ -212,7 +214,7 @@ $$v_y = g\,t \qquad v = \sqrt{v_x^2 + v_y^2} \qquad E_k = \tfrac{1}{2}\,m\,v^2$$
 
 ## 📄 Lisensi
 
-Belum ada lisensi yang ditentukan. Tambahkan file `LICENSE` (misalnya MIT) bila repositori ini ingin dibagikan secara terbuka.
+Proyek ini bersifat open source dan dirilis di bawah **[Lisensi MIT](LICENSE)**. Anda bebas menggunakan, menyalin, memodifikasi, dan membagikannya, selama menyertakan pemberitahuan hak cipta dan lisensi asli.
 
 ---
 
