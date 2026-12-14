@@ -31,7 +31,7 @@ Bom dilepaskan dari pesawat yang melaju mendatar ($v_{0x} = v_0$, $v_{0y} = 0$) 
 
 1. *Clone* atau unduh repositori ini:
    ```bash
-   git clone https://github.com/username/bomber-physics.git
+   git clone https://github.com/micellino/bomber-physics.git
    ```
 2. Buka file `index.html` langsung melalui peramban (*browser*) modern (Chrome, Edge, Firefox, atau Safari).
 
