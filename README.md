@@ -45,8 +45,8 @@ Bom dilepaskan dari pesawat yang melaju mendatar ($v_{0x} = v_0$, $v_{0y} = 0$) 
 
 ## 👥 Tim Pengembang (Kelompok 4)
 
-* **Michellino Dayaqqova** — `F11.2026.00230`
+* **Michellino Dayaqqova** `F11.2026.00230`
 
-* **Vallia Unzila Rizqyka** — `F11.2026.00258`
+* **Vallia Unzila Rizqyka** `F11.2026.00258`
 
-* **Marissa Bella Mumtazanoer** — `F11.2026.00234`
+* **Marissa Bella Mumtazanoer** `F11.2026.00234`
