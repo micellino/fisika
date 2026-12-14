@@ -56,6 +56,12 @@ button:hover{background:#21376a}button.on{background:#0369a1;color:#fff}
 .ih-lbl{font-size:10px;font-weight:600;color:#94a3b8;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 .ih-grp button{padding:3px 7px;font-size:10px;min-height:24px;background:#18284a;border:1px solid rgba(56,189,248,.22);color:#e2e8f0}
 .ih-grp button:hover{background:#0369a1;color:#fff}
+.dx-custom-box{display:inline-flex;align-items:center;gap:3px;background:rgba(8,14,28,.85);border:1px solid rgba(251,191,36,.38);border-radius:6px;padding:2px 5px}
+.dx-custom-box input{width:54px;background:transparent;border:0;color:#fbbf24;font:700 10.5px Poppins,sans-serif;text-align:right;outline:none;user-select:text;-moz-appearance:textfield;appearance:textfield}
+.dx-custom-box input::-webkit-inner-spin-button,.dx-custom-box input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.dx-custom-box span{font-size:9.5px;font-weight:600;color:#94a3b8}
+.dx-custom-box button{padding:2px 6px;min-height:20px;font-size:9.5px;background:#b45309;border:0;color:#fff;border-radius:4px}
+.dx-custom-box button:hover{background:#d97706}
 #t-scrub{width:155px;accent-color:#fbbf24;cursor:pointer}
 #t-scrub-val{font-weight:700;font-size:10.5px;color:#fbbf24;min-width:92px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ih-sep{width:1px;height:18px;background:rgba(148,163,184,.25)}
@@ -105,6 +111,14 @@ input[type=range]::-moz-range-track{height:3.5px;background:#2a3a5c}
 input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--c)}
 
 .chips{display:flex;flex-wrap:wrap;gap:3px}.chips button{font-size:10px;padding:3px 6px}
+.dx-panel-row{display:flex;align-items:center;gap:4px;margin-top:4px;padding:4px 6px;border-radius:6px;background:rgba(15,24,44,.75);border:1px solid rgba(251,191,36,.24)}
+.dx-panel-row label{font-size:9.5px;font-weight:600;color:#fbbf24;display:inline-flex;align-items:center;white-space:nowrap}
+.dx-panel-row input{flex:1;min-width:0;background:rgba(8,14,28,.88);border:1px solid rgba(251,191,36,.35);border-radius:5px;color:#fde047;font:700 10.5px Poppins,sans-serif;text-align:right;padding:2px 6px;outline:none;user-select:text;-moz-appearance:textfield;appearance:textfield}
+.dx-panel-row input::-webkit-inner-spin-button,.dx-panel-row input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.dx-panel-row input:focus{border-color:#fbbf24}
+.dx-panel-row span{font-size:9.5px;font-weight:600;color:#94a3b8}
+.dx-panel-row button{padding:3px 8px;font-size:9.8px;background:#b45309;color:#fff;font-weight:600;border-radius:5px;flex-shrink:0}
+.dx-panel-row button:hover{background:#d97706}
 .tg-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px 6px}
 .tg{display:flex;justify-content:space-between;align-items:center;cursor:pointer;background:rgba(15,24,44,.55);padding:4px 6px;border-radius:6px;gap:4px}
 .tg span{display:flex;align-items:center;font-size:10px;line-height:1.2}
@@ -277,7 +291,7 @@ body:has(aside.collapsed) #hud-cards{padding-right:78px}
 #bar .desk-only{display:none}
 #bar .mob-only{display:inline-flex}
 #side-panel{position:fixed;z-index:1100;left:0;right:0;top:auto;margin:0 auto;width:min(560px,calc(100% - 16px));bottom:calc(54px + env(safe-area-inset-bottom,0px));max-height:min(68vh,calc(100vh - 130px));max-height:min(68dvh,calc(100dvh - 130px));flex:none;display:flex;flex-direction:column;background:rgba(10,17,32,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(56,189,248,.32);border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.6);overflow:hidden;opacity:1;visibility:visible;transform:none;transition:opacity .2s ease,transform .22s ease,visibility .2s}
-#side-panel.collapsed{width:min(560px,calc(100% - 16px));height:auto;flex:none;border:1px solid rgba(56,189,248,.32);opacity:0;visibility:hidden;pointer-events:none;transform:translate3d(0,18px,0) scale(.98)}
+#side-panel.collapsed{width:min(560px,calc(100% - 16px));height:auto;flex:none;border:1px solid rgba(56,189,248,.32);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(18px) scale(.98)}
 #side-panel .mm-head{display:flex;align-items:center;gap:6px;padding:7px 8px 7px 12px;border-bottom:1px solid rgba(56,189,248,.2);flex:none}
 #side-panel .mm-title{font-weight:700;font-size:12px;color:#e6edf7;display:flex;align-items:center;gap:6px;margin-right:auto}
 #side-panel .mm-head button{min-height:34px;padding:4px 10px;font-size:10.5px}
@@ -301,7 +315,7 @@ body:has(aside.collapsed) #hud-cards{padding-right:78px}
 #bar{left:0;right:0;bottom:0;transform:none;width:auto;max-width:none;border-radius:0;padding:4px 6px;gap:4px;background:#0f172a;border:0;border-top:1px solid #334155;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
 #bar #drop-here{display:none !important}
 #inspect-hud{bottom:64px}
-#ih-plane{flex-wrap:nowrap}
+#ih-plane{flex-wrap:wrap;justify-content:center}
 #ih-plane button{white-space:nowrap}
 }
 </style></head><body>
@@ -355,6 +369,12 @@ body:has(aside.collapsed) #hud-cards{padding-right:78px}
    <button onclick="nudgePlane(-10)" title="Mundur 10 m [Panah Kiri]">-10m</button>
    <button onclick="nudgePlane(10)" title="Maju 10 m [Panah Kanan]">+10m</button>
    <button onclick="nudgePlane(50)" title="Maju 50 m">+50m</button>
+   <span class="dx-custom-box" title="Atur langsung jarak horizontal ΔX antara pesawat dengan kapal">
+    <span>ΔX:</span>
+    <input type="number" id="ih-dx-in" step="1" aria-label="Jarak pesawat dengan kapal">
+    <span>m</span>
+    <button type="button" onclick="applyCustomDeltaX('ih-dx-in')">Set</button>
+   </span>
    <button id="ih-drop-here" class="hid" onclick="dropFromManualPos()" style="background:#e11d48;border-color:#fb7185;color:#fff;font-weight:600;white-space:nowrap" title="Lanjutkan simulasi dan jatuhkan bom dari posisi ini"><i class="fa-solid fa-bomb"></i>Jatuhkan</button>
   </div>
   <div class="ih-sep" id="ih-sep"></div>
@@ -430,14 +450,7 @@ body:has(aside.collapsed) #hud-cards{padding-right:78px}
  </div>
 </aside>
 <script>
-const _dc=Object.create(null),$=i=>{const e=_dc[i];return e&&e.isConnected?e:(_dc[i]=document.getElementById(i))},
-setTxt=(el,v)=>{if(el&&el._tv!==v){el._tv=v;el.textContent=v}},
-setClr=(el,v)=>{if(el&&el._cv!==v){el._cv=v;el.style.color=v}},
-setHTML=(el,v)=>{if(el&&el._hv!==v){el._hv=v;el.innerHTML=v}},
-_GC=new Map(),
-gradCache=(key,make)=>{let e=_GC.get(key);if(!e){if(_GC.size>64)_GC.clear();e=make();_GC.set(key,e)}return e},
-partPool=[],splashPool=[],
-MACH1=343,
+const $=i=>document.getElementById(i),MACH1=343,
 MIN_SAFE_ALT=450,SAFE_ALT_MAX=600,BLAST_RADIUS=55,
 PLANE_SCALE=0.88,SHIP_SCALE=2.05,BOMB_SCALE=0.68,
 I=(n,s='')=>`<i class="fa-solid fa-${n} fa-fw" style="${s}"></i>`,
@@ -464,7 +477,6 @@ function toggleAside(){
  btn.classList.toggle('hid',!isCollapsed);
  $('cmp').style.top=isCollapsed?'76px':'44px';
  const fab=$('btn-panel-fab');if(fab)fab.classList.toggle('on',!isCollapsed);
- if(!isCollapsed)refreshAnalysis();
  SFX.click();
  setTimeout(resize,230);
 }
@@ -931,13 +943,13 @@ const clouds=Array.from({length:14},(_,i)=>({
 function addRainSplash(x,y,n=2){
  if(rainSplashes.length>140)return;
  for(let i=0;i<n;i++){
-  const sp=splashPool.pop()||{};
-  sp.x=x+(Math.random()-0.5)*6;
-  sp.y=y;
-  sp.vx=(Math.random()-0.5)*46;
-  sp.vy=-(20+Math.random()*32);
-  sp.life=0.15+Math.random()*0.1;
-  rainSplashes.push(sp);
+  rainSplashes.push({
+   x:x+(Math.random()-0.5)*6,
+   y:y,
+   vx:(Math.random()-0.5)*46,
+   vy:-(20+Math.random()*32),
+   life:0.15+Math.random()*0.1
+  });
  }
 }
 
@@ -995,6 +1007,7 @@ function applyPreset(n){
 $('p1').innerHTML=
  presetSec()+
  `<section class="sec"><div class="sh">${Ip('sliders')}Parameter Fisika &amp; Target</div><div class="param-grid">${P.map(p=>row(p[0])).join('')}</div>`+
+ `<div class="dx-panel-row" title="Input kustom jarak horizontal ΔX pesawat terhadap kapal saat ini"><label for="panel-dx-in">${Ip('arrows-left-right')}Jarak Pesawat–Kapal (ΔX):</label><input type="number" id="panel-dx-in" step="1" aria-label="Input kustom jarak pesawat dengan kapal"><span>m</span><button type="button" onclick="applyCustomDeltaX('panel-dx-in')">Atur</button></div>`+
  `<div class="chips" style="margin-top:2px">${ch("set('height',500)",'shield-halved','h: 500m')}${ch("set('shipV',0)",'anchor','Kapal Diam')}${ch("set('shipV',25)",'ship','Kapal 25m/s')}${ch("spawnNextShip(true)",'dice','Acak Kapal')}</div>`+
  `<div class="chips" style="margin-top:3px"><span style="font-size:9.3px;color:#94a3b8;display:inline-flex;align-items:center;margin-right:2px">${Ip('plane')}Posisi X:</span>${ch("nudgePlane(-10)",'backward-step','-10 m')}${ch("nudgePlane(10)",'forward-step','+10 m')}${ch("setPlanePos(0)",'angles-left','0 m')}${ch("dropFromManualPos()",'bomb','Jatuhkan dari Titik Ini','color:#fbbf24','btn-panel-drop-here')}</div></section>`+
  `<section class="sec"><div class="sh">${Ip('globe')}Lingkungan &amp; Cuaca</div>`+
@@ -1041,6 +1054,14 @@ P.forEach(([k, ,minV,maxV,stepV])=>{
  numEl.addEventListener('blur',commitNum);
  numEl.addEventListener('keydown',e=>{
   if(e.key==='Enter'){e.preventDefault();commitNum();numEl.blur();}
+  e.stopPropagation();
+ });
+});
+['panel-dx-in','ih-dx-in'].forEach(id=>{
+ const el=$(id);
+ if(!el)return;
+ el.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){e.preventDefault();applyCustomDeltaX(id);el.blur();}
   e.stopPropagation();
  });
 });
@@ -1162,9 +1183,13 @@ function set(k,v,fromTyping=false){
   else S.env='custom';
   updateEnvButtons();
  }
- if(k==='targetX'&&!S.bomb)S.shipX=S.planeX+clamped;
+ if(k==='targetX'&&!S.bomb){
+  S.shipX=S.planeX+clamped;
+  S.smoothRelX=S.shipX-S.th.dx;
+ }
  calc();
  if(!S.bomb)predict();
+ hud();
 }
 function setSmooth(k,v){
  const p=P.find(x=>x[0]===k);
@@ -1183,7 +1208,7 @@ function setSmooth(k,v){
   $('u-'+k).textContent=clamped<MIN_SAFE_ALT?'m ⚠':'m';
  }
 }
-function tab(n){[1,2,3].forEach(i=>{$('p'+i).classList.toggle('hid',i!==n);$('tb'+i).classList.toggle('on',i===n)});if(n===2)refreshAnalysis()}
+function tab(n){[1,2,3].forEach(i=>{$('p'+i).classList.toggle('hid',i!==n);$('tb'+i).classList.toggle('on',i===n)})}
 function setCam(m){
  S.cam=m;
  document.querySelectorAll('#cams button[data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
@@ -1215,6 +1240,47 @@ function setPlanePos(newX){
   predict();
  }
  hud();
+}
+
+function applyCustomDeltaX(inputId){
+ const el=$(inputId);
+ if(!el)return;
+ const val=parseFloat(el.value);
+ if(!Number.isFinite(val))return;
+ const customDx=Math.max(-2500,Math.min(5000,val));
+ S.preset=0;updatePresetButtons();
+ if(!S.started){
+  S.planeX=0;
+  S.shipX=customDx;
+  const clampedTarget=Math.max(200,Math.min(3000,Math.abs(customDx)));
+  S.targetX=clampedTarget;
+  $('s-targetX').value=clampedTarget;
+  if(document.activeElement!==$('v-targetX'))$('v-targetX').value=clampedTarget.toFixed(0);
+  S.smoothRelX=S.shipX-S.th.dx;
+  calc();predict();hud();
+  SFX.click();
+  return;
+ }
+ if(S.bomb){
+  S.planeX=S.shipX-customDx;
+  S.smoothRelX=S.shipX-S.th.dx;
+  hud();
+  SFX.click();
+  return;
+ }
+ if(S.planeX===0 || S.paused){
+  S.shipX=S.planeX+customDx;
+  const clampedTarget=Math.max(200,Math.min(3000,Math.abs(customDx)));
+  S.targetX=clampedTarget;
+  $('s-targetX').value=clampedTarget;
+  if(document.activeElement!==$('v-targetX'))$('v-targetX').value=clampedTarget.toFixed(0);
+ }else{
+  S.planeX=S.shipX-customDx;
+ }
+ S.smoothRelX=S.shipX-S.th.dx;
+ calc();predict();hud();
+ badge(`ΔX diatur ke ${customDx.toFixed(1)} m`,'#fbbf24');
+ SFX.click();
 }
 
 function nudgePlane(delta){
@@ -1363,12 +1429,11 @@ function calc(){
 // ===== Fisika (GLB horizontal + GLBB vertikal, tanpa hambatan udara) =====
 const waveH=(x,t)=>S.wave*(1.7*Math.sin(x*.021+t*1.2)+1.1*Math.sin(x*.011+t*.9)+.6*Math.sin(x*.06+t*1.9));
 
-const _predPts=Array.from({length:61},()=>({x:0,y:0})),_noPts=[];
 function predict(){
- if(!S.preview&&!S.autoDrop&&S.cam!=='free'){S.pred=null;S.pts=_noPts;return}
- const L=launchVec(),dropX=S.planeX,h=S.height,vx=L.vx,gr=S.gravity,t=fallTime(S.height,S.gravity),N=60,pts=_predPts;
- for(let i=0;i<=N;i++){const tt=t*i/N;const q=pts[i];q.x=dropX+vx*tt;q.y=Math.max(0,h-.5*gr*tt*tt)}
- const xe=dropX+vx*t,ye=waveH(xe,S.T+t);
+ if(!S.preview&&!S.autoDrop&&S.cam!=='free'){S.pred=null;S.pts=[];return}
+ const L=launchVec(),sh={dropX:S.planeX,h:S.height,vx:L.vx,v0y:0,g:S.gravity},t=fallTime(S.height,S.gravity),N=60,pts=[];
+ for(let i=0;i<=N;i++){const b=bombAt(sh,t*i/N);pts.push({x:b.x,y:b.y})}
+ const xe=sh.dropX+sh.vx*t,ye=waveH(xe,S.T+t);
  pts[N].y=ye;
  S.pts=pts;S.pred={x:xe,y:ye,t}}
 
@@ -1400,7 +1465,7 @@ function updateImpactCard(){
  const ls=S.lastShot;if(!ls||!ls.shot)return;
  const sh=ls.shot,t=ls.bt,vx=ls.vxImpact,vy=ls.vyImpact,vt=ls.vTotal,Ek=ls.Ek,f=(n,d=2)=>n.toFixed(d);
  const r=(p,q)=>`<div class="fm">${p} = <b>${q}</b></div>`,sgn=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(2);
- setHTML($('a-impact'),
+ $('a-impact').innerHTML=
   `<div class="fm s">v₀ = ${f(sh.v0)} m/s · m = ${sh.m} kg · g = ${f(sh.g)} m/s² · angin = ${f(sh.wind)} m/s</div>`+
   r(`t jatuh`,`${f(t)} s`)+
   r(`vᵧ = g·t = ${f(sh.g)} × ${f(t)}`,`${f(vy)} m/s`)+
@@ -1410,11 +1475,11 @@ function updateImpactCard(){
   r(`ΔX teori (angin tenang)`,`${f(sh.dx0)} m`)+
   r(`ΔX aktual (dengan angin)`,`${f(sh.dxW)} m`)+
   r(`Selisih Pergeseran`,`${sgn(sh.shift)} m`)+
-  r(`Jarak jatuh dari pusat kapal`,`${f(ls.err)} m`));
+  r(`Jarak jatuh dari pusat kapal`,`${f(ls.err)} m`);
 }
 
 // ===== Partikel & kapal hancur =====
-const addPart=(x,y,vx,vy,r,col,dec,sm)=>{const p=partPool.pop()||{};p.x=x;p.y=y;p.vx=vx;p.vy=vy;p.r=r;p.col=col;p.life=1;p.dec=dec;p.sm=sm;parts.push(p)};
+const addPart=(x,y,vx,vy,r,col,dec,sm)=>parts.push({x,y,vx,vy,r,col,life:1,dec,sm});
 function spawn(x,y,fire,n=85,k=1.35){const C=fire?['#ffedd5','#fef08a','#fbbf24','#f97316','#ef4444','#475569']:['#ffffff','#e0f2fe','#bae6fd','#7dd3fc','#38bdf8'];
  for(let i=0;i<n;i++){const sm=i>n*.68,a=Math.random()*6.283,s=((sm?20:38)+Math.random()*65)*k;
   addPart(x,y,Math.cos(a)*s,((sm?30:42)+Math.random()*75)*k,(sm?3.4+Math.random()*5.2:1.6+Math.random()*3.2)*k,C[Math.random()*C.length|0],(sm?1.05:1.65)+Math.random()*.55,sm)}}
@@ -1525,7 +1590,7 @@ function resetAll(){
  updateAutoAimUI();
  S.env='earth';S.timeMode='day';updateEnvButtons();
  S.weather='clear';updateWeatherButtons();
- S.score=0;$('sc').textContent=0;S.trail=[];S.old=[];S.lastShot=null;S.shot=null;$('a-last').textContent='Belum ada tembakan.';$('a-impact')._hv=null,$('a-impact').textContent='Belum ada tembakan. Jatuhkan bom untuk melihat vᵧ, v total, dan Energi Kinetik.';resetPlane();
+ S.score=0;$('sc').textContent=0;S.trail=[];S.old=[];S.lastShot=null;S.shot=null;$('a-last').textContent='Belum ada tembakan.';$('a-impact').textContent='Belum ada tembakan. Jatuhkan bom untuk melihat vᵧ, v total, dan Energi Kinetik.';resetPlane();
 }
 
 // ===== Auto-Aim =====
@@ -1731,12 +1796,12 @@ function tick(dt){
   if(r.x>1.15)r.x=-0.15;if(r.x<-0.15)r.x=1.15;
  });
 
- {let w=0;for(let i=0,n=rainSplashes.length;i<n;i++){
+ for(let i=rainSplashes.length-1;i>=0;i--){
   const sp=rainSplashes[i];
   sp.life-=dt;
-  if(sp.life<=0)splashPool.push(sp);
-  else{sp.x+=sp.vx*dt;sp.y+=sp.vy*dt;sp.vy+=160*dt;rainSplashes[w++]=sp}
- }rainSplashes.length=w}
+  if(sp.life<=0)rainSplashes.splice(i,1);
+  else{sp.x+=sp.vx*dt;sp.y+=sp.vy*dt;sp.vy+=160*dt;}
+ }
 
  if(S.postExpTimer>0){
   S.postExpTimer-=dt;
@@ -1806,18 +1871,16 @@ function tick(dt){
   if(age<1.5&&Math.random()<dt*42){const sm=Math.random()<.5;addPart(p.x+(Math.random()-.5)*8,p.y+Math.random()*6,(Math.random()-.5)*12,18+Math.random()*16,sm?2.5+Math.random()*2.5:1.4+Math.random()*1.8,sm?'#475569':'#f97316',1.55,sm)}
   if(age>1.9)wreck.splice(i,1);
  }
- {let w=0;for(let i=0,n=parts.length;i<n;i++){
+ for(let i=parts.length-1;i>=0;i--){
   const p=parts[i];p.life-=p.dec*dt;
-  if(p.life<=0)partPool.push(p);else{if(p.sm)p.r+=3.8*dt*6;else p.vy-=42*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;parts[w++]=p}
- }parts.length=w}
+  if(p.life<=0)parts.splice(i,1);else{if(p.sm)p.r+=3.8*dt*6;else p.vy-=42*dt;p.x+=p.vx*dt;p.y+=p.vy*dt}
+ }
  S.shake=Math.max(0,S.shake-3.2*dt);S.flash=Math.max(0,S.flash-4.2*dt);if(S.ring)S.ring.t+=dt*1.9;
  hud();camUpdate(dt);
 }
 
-function analysisVisible(){const sp=$('side-panel'),p2=$('p2');return !!sp&&!!p2&&!sp.classList.contains('collapsed')&&!p2.classList.contains('hid')}
-function refreshAnalysis(){try{if(S.started)hud()}catch(e){}}
 function hud(){
- const f=(i,v,u)=>setTxt($('t-'+i),v.toFixed(2)+' '+u),a=S.shipX-S.planeX,e=a-S.th.dx;
+ const f=(i,v,u)=>$('t-'+i).textContent=v.toFixed(2)+' '+u,a=S.shipX-S.planeX,e=a-S.th.dx;
  const sh=getInspectShot();
  const isInspecting=!S.bomb && sh && S.inspectT!==null;
  const inspB=isInspecting?bombAt(sh,S.inspectT):null;
@@ -1827,41 +1890,39 @@ function hud(){
  const curY=S.bomb?bp.y:(isInspecting?inspB.y:S.height);
 
  f('px',S.planeX,'m');f('dx',a,'m');f('vx',curVx,'m/s');f('vy',curVy,'m/s');f('y',curY,'m');f('t',curT,'s');
- setClr($('t-dx'),a<0?'#fb7185':'#fbbf24');
+ ['panel-dx-in','ih-dx-in'].forEach(id=>{
+  const el=$(id);
+  if(el && document.activeElement!==el)el.value=a.toFixed(1);
+ });
+ $('t-dx').style.color=a<0?'#fb7185':'#fbbf24';
+ $('a-dx').textContent=a.toFixed(2)+' m';$('a-id').textContent=S.th.dx.toFixed(2)+' m';$('a-id0').textContent=S.th.dx0.toFixed(2)+' m';
  const shT=(S.th.shift>=0?'+':'−')+Math.abs(S.th.shift).toFixed(2)+' m';
- setTxt($('c-dx0'),S.th.dx0.toFixed(2)+' m');setTxt($('c-dxw'),S.th.dx.toFixed(2)+' m');setTxt($('c-sh'),shT);
+ $('a-shift').textContent=shT;$('c-dx0').textContent=S.th.dx0.toFixed(2)+' m';$('c-dxw').textContent=S.th.dx.toFixed(2)+' m';$('c-sh').textContent=shT;
+ const st=S.bomb?['Bom meluncur…','#fbbf24']:isInspecting?[`Inspeksi t = ${curT.toFixed(2)} s`,'#38bdf8']:S.autoAim?(S.aimAdjusting?['Auto-Aim: membidik aman','#38bdf8']:['Auto-Aim terkunci','#38bdf8']):Math.abs(e)<=2?['Jatuhkan sekarang','#34d399']:e>0?[`Tunggu ≈ ${(e/Math.max(launchVec().v0x-S.shipV,1)).toFixed(2)} s`,'#e6edf7']:['Titik lepas terlewat','#fb7185'];
+ $('a-st').textContent=st[0];$('a-st').style.color=st[1];
+ if(!S.bomb){const d=S.pred?S.pred.x-(S.shipX+S.shipV*S.pred.t):0;$('a-pr').textContent=S.pred?`${d>=0?'+':''}${d.toFixed(2)} m dari kapal`:'dimatikan'}
 
- // Menu Analisis: DOM-nya hanya diperbarui saat panel & tab Analisis benar-benar terlihat
- if(analysisVisible()){
-  setTxt($('a-dx'),a.toFixed(2)+' m');setTxt($('a-id'),S.th.dx.toFixed(2)+' m');setTxt($('a-id0'),S.th.dx0.toFixed(2)+' m');
-  setTxt($('a-shift'),shT);
-  const st=S.bomb?['Bom meluncur…','#fbbf24']:isInspecting?[`Inspeksi t = ${curT.toFixed(2)} s`,'#38bdf8']:S.autoAim?(S.aimAdjusting?['Auto-Aim: membidik aman','#38bdf8']:['Auto-Aim terkunci','#38bdf8']):Math.abs(e)<=2?['Jatuhkan sekarang','#34d399']:e>0?[`Tunggu ≈ ${(e/Math.max(launchVec().v0x-S.shipV,1)).toFixed(2)} s`,'#e6edf7']:['Titik lepas terlewat','#fb7185'];
-  setTxt($('a-st'),st[0]);setClr($('a-st'),st[1]);
-  if(!S.bomb){const d=S.pred?S.pred.x-(S.shipX+S.shipV*S.pred.t):0;setTxt($('a-pr'),S.pred?`${d>=0?'+':''}${d.toFixed(2)} m dari kapal`:'dimatikan')}
-
-  if(isInspecting && S.lastShot){
-   const EkCur=0.5*sh.m*(inspB.vt*inspB.vt);
-   const f2=(n,d=2)=>n.toFixed(d),sgn=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(2);
-   const r=(p,q)=>`<div class="fm">${p} = <b>${q}</b></div>`;
-   setHTML($('a-impact'),
-      `<div class="fm s" style="color:#38bdf8">Mode Timeline (t = ${f2(curT)} s dari ${f2(sh.tFall)} s) · X = ${f2(inspB.x)} m, Y = ${f2(inspB.y)} m</div>`+
-      r(`vᵧ(t) = g·t = ${f2(sh.g)} × ${f2(curT)}`,`${f2(inspB.vy)} m/s`)+
-      r(`vₓ(t) = v₀ + v<sub>angin</sub>`,`${f2(inspB.vx)} m/s`)+
-      r(`v(t) = ${sq(`${f2(inspB.vx)}² + ${f2(inspB.vy)}²`)}`,`${f2(inspB.vt)} m/s`)+
-      r(`Ek(t) = ½·m·v(t)²`,`${fmtJ(EkCur)} (${fmtMJ(EkCur)})`)+
-      r(`ΔX teori (angin tenang)`,`${f2(sh.dx0)} m`)+
-      r(`ΔX aktual (dengan angin)`,`${f2(sh.dxW)} m`)+
-      r(`Selisih Pergeseran`,`${sgn(sh.shift)} m`));
-    
-  }else if(!isInspecting && S.lastShot){
-   updateImpactCard();
-  }
+ if(isInspecting && S.lastShot){
+  const EkCur=0.5*sh.m*(inspB.vt*inspB.vt);
+  const f2=(n,d=2)=>n.toFixed(d),sgn=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(2);
+  const r=(p,q)=>`<div class="fm">${p} = <b>${q}</b></div>`;
+  $('a-impact').innerHTML=
+   `<div class="fm s" style="color:#38bdf8">Mode Timeline (t = ${f2(curT)} s dari ${f2(sh.tFall)} s) · X = ${f2(inspB.x)} m, Y = ${f2(inspB.y)} m</div>`+
+   r(`vᵧ(t) = g·t = ${f2(sh.g)} × ${f2(curT)}`,`${f2(inspB.vy)} m/s`)+
+   r(`vₓ(t) = v₀ + v<sub>angin</sub>`,`${f2(inspB.vx)} m/s`)+
+   r(`v(t) = ${sq(`${f2(inspB.vx)}² + ${f2(inspB.vy)}²`)}`,`${f2(inspB.vt)} m/s`)+
+   r(`Ek(t) = ½·m·v(t)²`,`${fmtJ(EkCur)} (${fmtMJ(EkCur)})`)+
+   r(`ΔX teori (angin tenang)`,`${f2(sh.dx0)} m`)+
+   r(`ΔX aktual (dengan angin)`,`${f2(sh.dxW)} m`)+
+   r(`Selisih Pergeseran`,`${sgn(sh.shift)} m`);
+ }else if(!isInspecting && S.lastShot){
+  updateImpactCard();
  }
  updateInspectHUD();
 }
 
 // ===== Kamera Stabil + Mode Free Cam & Drag Objek Interaktif =====
-const cn=document.createElement('canvas'),g=cn.getContext('2d',{alpha:false}),C={cx:300,cyOffset:0,s:1};let W=0,H=0,dpr=1,bY=0,phone=false;
+const cn=document.createElement('canvas'),g=cn.getContext('2d'),C={cx:300,cyOffset:0,s:1};let W=0,H=0,dpr=1,bY=0,phone=false;
 $('cv').prepend(cn);
 function resize(){dpr=Math.min(devicePixelRatio,2);W=$('cv').clientWidth;H=$('cv').clientHeight;cn.width=W*dpr;cn.height=H*dpr;phone=matchMedia("(max-width:768px)").matches;bY=H-(phone?108:88)}
 addEventListener('resize',resize);
@@ -2103,7 +2164,7 @@ function sea(off,amp,ph,c1,c2,yo,al){
  const s=C.s,baseY=bY+C.cyOffset;g.globalAlpha=al;g.beginPath();g.moveTo(-14,H+14);
  for(let px=-12;px<=W+16;px+=4)g.lineTo(px,baseY-waveH(C.cx+(px-W/2)/s+off,S.T*ph)*amp*s+yo);
  g.lineTo(W+16,H+14);g.closePath();
- const gr=gradCache('sea|'+c1+'|'+c2+'|'+baseY+'|'+H,()=>{const q=g.createLinearGradient(0,baseY-20,0,H);q.addColorStop(0,c1);q.addColorStop(1,c2);return q});g.fillStyle=gr;g.fill();g.globalAlpha=1;
+ const gr=g.createLinearGradient(0,baseY-20,0,H);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.fill();g.globalAlpha=1;
 }
 
 function part(k){
@@ -2144,7 +2205,9 @@ function drawShip(){
  [0,1,2,3].forEach(part);
 
  if(lightsOn){
-  const beam=gradCache('shipBeam',()=>{const q=g.createLinearGradient(35,-6,115,-12);q.addColorStop(0,'rgba(254,240,138,0.68)');q.addColorStop(1,'rgba(254,240,138,0)');return q});
+  const beam=g.createLinearGradient(35,-6,115,-12);
+  beam.addColorStop(0,'rgba(254,240,138,0.68)');
+  beam.addColorStop(1,'rgba(254,240,138,0)');
   g.fillStyle=beam;
   g.beginPath();g.moveTo(35,-6);g.lineTo(118,-22);g.lineTo(118,4);g.closePath();g.fill();
 
@@ -2359,7 +2422,6 @@ function calcUI(){
  let lum=S.env==='moon'?0.04:(S.timeMode==='night'?0.1:(S.env==='mars'?0.3:1));
  lum=Math.max(0,lum*(1-wFx.skyDark*1.45));
  const t=smoothstep(0.38,0.62,lum);
- if(U&&U.t===t&&uiSig===[Math.round(t*20),S.env].join('|'))return;
  const m=(l,d)=>lerpRGB(l,d,t);
  U={t,
   ink:m([238,245,255],[9,30,56]),
@@ -2402,10 +2464,16 @@ function tag(txt,x,y,col,align='center'){
  g.restore();
 }
 
-// ===== Cache layer langit (gradasi + kabut horizon + peredupan cuaca) =====
-// Hanya digambar ulang saat ukuran layar / kamera / tema / cuaca berubah; selain itu cukup 1x drawImage.
-function paintSky(c,baseY,th,wFx,dark){
- const sk=c.createLinearGradient(0,0,0,Math.max(120,baseY));
+function draw(){
+ calcUI();
+ const s=C.s,th=ENVS[S.env]||ENVS.earth,wFx=getWeatherFx();
+ const dark=getDarknessLevel();
+ const topTags=[];
+ g.setTransform(dpr,0,0,dpr,0,0);
+ if(S.shake>0)g.translate((Math.random()-.5)*12*S.shake,(Math.random()-.5)*12*S.shake);
+
+ const baseY=bY+C.cyOffset;
+ const sk=g.createLinearGradient(0,0,0,Math.max(120,baseY));
  if(S.env==='earth'){
   if(S.timeMode==='night'){
    sk.addColorStop(0,'#020617');
@@ -2429,57 +2497,26 @@ function paintSky(c,baseY,th,wFx,dark){
  }else{
   sk.addColorStop(0,th.sky1);sk.addColorStop(0.68,th.sky2);sk.addColorStop(1,'#1e293b');
  }
- c.fillStyle=sk;c.fillRect(-14,-14,W+28,H+28);
+ g.fillStyle=sk;g.fillRect(-14,-14,W+28,H+28);
 
- const hz=c.createLinearGradient(0,baseY-85,0,baseY+8);
+ const hz=g.createLinearGradient(0,baseY-85,0,baseY+8);
  hz.addColorStop(0,'rgba(255,255,255,0)');
  hz.addColorStop(1,S.env==='mars'?`rgba(253,186,116,${0.24*(1-dark*0.6)})`:dark>0.5?'rgba(56,189,248,0.12)':'rgba(224,242,254,0.34)');
- c.fillStyle=hz;c.fillRect(-14,baseY-85,W+28,96);
+ g.fillStyle=hz;g.fillRect(-14,baseY-85,W+28,96);
  if(wFx.skyDark>0){
-  c.fillStyle=`rgba(2,5,14,${wFx.skyDark})`;
-  c.fillRect(-14,-14,W+28,Math.max(0,baseY+20));
+  g.fillStyle=`rgba(2,5,14,${wFx.skyDark})`;
+  g.fillRect(-14,-14,W+28,Math.max(0,baseY+20));
  }
-}
-const SKY={cv:null,cx:null,key:'',by:0,pend:'',pby:0};
-function skyLayer(baseY,th,wFx,dark){
- if(S.shake>0){paintSky(g,baseY,th,wFx,dark);return}
- const key=W+'|'+H+'|'+dpr+'|'+S.env+'|'+S.timeMode+'|'+wFx.skyDark+'|'+dark+'|'+th.sky1+'|'+th.sky2;
- if(SKY.key!==key||Math.abs(baseY-SKY.by)>=0.002){
-  // kunci harus stabil 2 frame berturut-turut sebelum layer dibuat (hindari biaya saat kamera bergerak)
-  if(SKY.pend!==key||Math.abs(baseY-SKY.pby)>=0.002){SKY.pend=key;SKY.pby=baseY;paintSky(g,baseY,th,wFx,dark);return}
-  const pad=Math.ceil(14*dpr/16)*16;
-  if(!SKY.cv){SKY.cv=document.createElement('canvas');SKY.cx=SKY.cv.getContext('2d',{alpha:false})}
-  SKY.cv.width=cn.width+2*pad;SKY.cv.height=cn.height+2*pad;
-  SKY.cx.setTransform(dpr,0,0,dpr,pad,pad);
-  paintSky(SKY.cx,baseY,th,wFx,dark);
-  SKY.key=key;SKY.by=baseY;
- }
- const pad=Math.ceil(14*dpr/16)*16;
- g.save();g.setTransform(1,0,0,1,0,0);g.drawImage(SKY.cv,-pad,-pad);g.restore();
-}
-
-function draw(){
- calcUI();
- const s=C.s,th=ENVS[S.env]||ENVS.earth,wFx=getWeatherFx();
- const dark=getDarknessLevel();
- const topTags=[];
- g.setTransform(dpr,0,0,dpr,0,0);
- if(S.shake>0)g.translate((Math.random()-.5)*12*S.shake,(Math.random()-.5)*12*S.shake);
-
- const baseY=bY+C.cyOffset;
- skyLayer(baseY,th,wFx,dark);
 
  const starAlpha=S.env==='moon'?1:(S.timeMode==='night'?0.92*(1-wFx.skyDark):0);
  if(starAlpha>0.01){
-  const sH=Math.max(180,baseY),sK=Math.max(0.85,Math.min(1.25,s*1.1));
-  for(let i=0;i<stars.length;i++){
-   const st=stars[i];
+  stars.forEach(st=>{
    const sx=st.x*W;
-   const sy=st.y*sH;
+   const sy=st.y*Math.max(180,baseY);
    const tw=(0.55+0.45*Math.sin(S.T*3.2+st.ph))*starAlpha;
    g.fillStyle=`rgba(248,250,252,${tw})`;
-   g.beginPath();g.arc(sx,sy,st.r*sK,0,7);g.fill();
-  }
+   g.beginPath();g.arc(sx,sy,st.r*Math.max(0.85,Math.min(1.25,s*1.1)),0,7);g.fill();
+  });
  }
 
  if((S.env==='moon'||S.env==='mars') && S.weather==='clear' && meteors.length>0){
@@ -2537,8 +2574,9 @@ function draw(){
     g.beginPath();g.arc(cxSun+6,cySun+5,5,0,7);g.fill();
    }
    if(baseY>0 && baseY<H){
-    const reflC=S.env==='mars'?'rgba(254,215,170,0.22)':dark>0.5?'rgba(226,232,240,0.16)':'rgba(254,243,199,0.26)';
-    const refl=gradCache('refl|'+cxSun+'|'+baseY+'|'+H+'|'+reflC,()=>{const q=g.createLinearGradient(cxSun,baseY-4,cxSun,H);q.addColorStop(0,reflC);q.addColorStop(1,'rgba(255,255,255,0)');return q});
+    const refl=g.createLinearGradient(cxSun,baseY-4,cxSun,H);
+    refl.addColorStop(0,S.env==='mars'?'rgba(254,215,170,0.22)':dark>0.5?'rgba(226,232,240,0.16)':'rgba(254,243,199,0.26)');
+    refl.addColorStop(1,'rgba(255,255,255,0)');
     g.fillStyle=refl;
     g.beginPath();
     g.moveTo(cxSun-28,baseY);g.lineTo(cxSun+28,baseY);g.lineTo(cxSun+95,H);g.lineTo(cxSun-95,H);
@@ -2635,7 +2673,9 @@ function draw(){
 
  if(rain.length>0){
   if(S.weather==='storm'){
-   const mist=gradCache('mist|'+baseY,()=>{const q=g.createLinearGradient(0,baseY-120,0,baseY+10);q.addColorStop(0,'rgba(148,163,184,0)');q.addColorStop(1,'rgba(148,163,184,0.16)');return q});
+   const mist=g.createLinearGradient(0,baseY-120,0,baseY+10);
+   mist.addColorStop(0,'rgba(148,163,184,0)');
+   mist.addColorStop(1,'rgba(148,163,184,0.16)');
    g.fillStyle=mist;g.fillRect(-14,baseY-120,W+28,130);
   }
   const effWind=S.wind;
@@ -2792,11 +2832,13 @@ function draw(){
   g.lineWidth=1.4;
   g.beginPath();g.ellipse(X(r.x),Y(r.y),k*maxBlastPx+4,k*maxBlastPx*0.26+2,0,0,7);g.stroke();
  }
- {let pc=null;for(let i=0;i<parts.length;i++){const p=parts[i];g.globalAlpha=Math.max(0,p.life);if(p.col!==pc){g.fillStyle=pc=p.col}g.beginPath();g.arc(X(p.x),Y(p.y),Math.max(p.r*s,1.8),0,7);g.fill()}}g.globalAlpha=1;
+ parts.forEach(p=>{g.globalAlpha=Math.max(0,p.life);g.fillStyle=p.col;g.beginPath();g.arc(X(p.x),Y(p.y),Math.max(p.r*s,1.8),0,7);g.fill()});g.globalAlpha=1;
 
  const speedAdr=Math.max(0,Math.min(1,(S.vx-120)/330));
  if(speedAdr>0.02){
-  const vig=gradCache('vig|'+W+'|'+H+'|'+speedAdr,()=>{const q=g.createRadialGradient(W/2,H/2,Math.min(W,H)*0.34,W/2,H/2,Math.max(W,H)*0.72);q.addColorStop(0,'rgba(8,15,30,0)');q.addColorStop(1,`rgba(8,15,30,${speedAdr*0.42})`);return q});
+  const vig=g.createRadialGradient(W/2,H/2,Math.min(W,H)*0.34,W/2,H/2,Math.max(W,H)*0.72);
+  vig.addColorStop(0,'rgba(8,15,30,0)');
+  vig.addColorStop(1,`rgba(8,15,30,${speedAdr*0.42})`);
   g.fillStyle=vig;
   g.fillRect(-14,-14,W+28,H+28);
 
